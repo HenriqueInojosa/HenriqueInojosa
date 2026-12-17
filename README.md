@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/titulo-toolkit.jpg" width="100%" alt="Toolkit" />
+  <img src="assets/titulo-toolkit.jpg" width="100%" alt="Tech Stack" />
 </p>
 
 <p align="center">
@@ -47,7 +47,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/titulo-contato.jpg" width="100%" alt="Send a raven" />
+  <img src="assets/titulo-contato.jpg" width="100%" alt="Contact" />
 </p>
 
 <p align="center">
