@@ -68,5 +68,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/rodape.png" width="100%" alt="Thanks for stopping by. Family isn't blood, it's who ships with you." />
+  <img src="assets/rodape.png" width="100%" alt="Thanks for stopping by." />
 </p>
