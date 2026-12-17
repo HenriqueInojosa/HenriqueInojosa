@@ -14,7 +14,36 @@
 </p>
 
 <p align="center">
-  <img src="assets/toolkit.jpg" width="100%" alt="Toolkit. Languages: TypeScript, JavaScript, Python. Back-end: Node.js, MySQL, PostgreSQL. Front-end: Next.js, Expo, Tailwind CSS, Angular, Ionic. DevOps: Docker, GitHub Actions." />
+  <img src="assets/titulo-toolkit.jpg" width="100%" alt="Toolkit" />
+</p>
+
+<p align="center">
+  <sub><b>LANGUAGES</b></sub><br/>
+  <a href="https://www.typescriptlang.org" target="_blank"><img src="assets/tech/typescript.jpg" width="104" alt="TypeScript" title="TypeScript" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank"><img src="assets/tech/javascript.jpg" width="104" alt="JavaScript" title="JavaScript" /></a>
+  <a href="https://www.python.org" target="_blank"><img src="assets/tech/python.jpg" width="104" alt="Python" title="Python" /></a>
+</p>
+
+<p align="center">
+  <sub><b>BACK-END</b></sub><br/>
+  <a href="https://nodejs.org" target="_blank"><img src="assets/tech/nodedotjs.jpg" width="104" alt="Node.js" title="Node.js" /></a>
+  <a href="https://www.mysql.com" target="_blank"><img src="assets/tech/mysql.jpg" width="104" alt="MySQL" title="MySQL" /></a>
+  <a href="https://www.postgresql.org" target="_blank"><img src="assets/tech/postgresql.jpg" width="104" alt="PostgreSQL" title="PostgreSQL" /></a>
+</p>
+
+<p align="center">
+  <sub><b>FRONT-END</b></sub><br/>
+  <a href="https://nextjs.org" target="_blank"><img src="assets/tech/nextdotjs.jpg" width="104" alt="Next.js" title="Next.js" /></a>
+  <a href="https://expo.dev" target="_blank"><img src="assets/tech/expo.jpg" width="104" alt="Expo" title="Expo" /></a>
+  <a href="https://tailwindcss.com" target="_blank"><img src="assets/tech/tailwindcss.jpg" width="104" alt="Tailwind CSS" title="Tailwind CSS" /></a>
+  <a href="https://angular.dev" target="_blank"><img src="assets/tech/angular.jpg" width="104" alt="Angular" title="Angular" /></a>
+  <a href="https://ionicframework.com" target="_blank"><img src="assets/tech/ionic.jpg" width="104" alt="Ionic" title="Ionic" /></a>
+</p>
+
+<p align="center">
+  <sub><b>DEVOPS</b></sub><br/>
+  <a href="https://www.docker.com" target="_blank"><img src="assets/tech/docker.jpg" width="104" alt="Docker" title="Docker" /></a>
+  <a href="https://github.com/features/actions" target="_blank"><img src="assets/tech/githubactions.jpg" width="104" alt="GitHub Actions" title="GitHub Actions" /></a>
 </p>
 
 <p align="center">
